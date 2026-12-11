@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { LucideBookmark, LucideClapperboard, LucideFilm, LucidePanelsTopLeft, LucideTv } from '@lucide/angular';
+import { MessageService } from '../services/MessageService';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, LucideFilm, LucidePanelsTopLeft, LucideTv, LucideClapperboard, LucideBookmark],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('cinema-app');
+  captMessage = inject(MessageService);
 }
