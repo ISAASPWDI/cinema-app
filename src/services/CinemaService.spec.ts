@@ -31,4 +31,13 @@ describe('CinemaService', () => {
     expect(service.getCinemaById(999)).toBeUndefined();
     expect(service.toggleBookmark(999)).toBeUndefined();
   });
+
+  it('searches by title, director or genre ignoring case and accents', () => {
+    const all = service.movies();
+    expect(service.searchMovies(all, '  NOLAN ').map(m => m.title)).toEqual(['Interstellar', 'Inception', 'The Dark Knight']);
+    expect(service.searchMovies(all, 'spírited').map(m => m.title)).toEqual(['Spirited Away']);
+    expect(service.searchMovies(all, 'thriller').map(m => m.title)).toEqual(['Parasite']);
+    expect(service.searchMovies(all, '')).toBe(all);
+    expect(service.searchMovies(all, 'zzz')).toEqual([]);
+  });
 });

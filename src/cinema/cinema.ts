@@ -1,4 +1,4 @@
-import { Component, computed, inject } from "@angular/core";
+import { Component, computed, inject, signal } from "@angular/core";
 import { Router, RouterLink } from "@angular/router";
 import { LucideBookmark, LucideBookmarkCheck, LucideSearch } from "@lucide/angular";
 import { BookmarkService } from "../services/BookmarkService";
@@ -18,7 +18,15 @@ export class CinemaComponent {
 
   queryFormatted = this.capitalizeFirst(this.router.url.split("/")[1]);
 
-  movies = computed(() => this.cinemaService.allMoviesByType(this.queryFormatted));
+  search = signal('');
+
+  movies = computed(() =>
+    this.cinemaService.searchMovies(this.cinemaService.allMoviesByType(this.queryFormatted), this.search())
+  );
+
+  onSearch(event: Event) {
+    this.search.set((event.target as HTMLInputElement).value);
+  }
 
   capitalizeFirst(str: string) {
     if (!str) return '';

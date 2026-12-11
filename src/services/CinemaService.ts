@@ -120,6 +120,10 @@ export const movies_dummy: Movie[] = [
   },
 ];
 
+function normalize(text: string): string {
+  return text.trim().toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ');
+}
+
 @Injectable({
   providedIn: 'root'
 })
@@ -138,6 +142,14 @@ export class CinemaService {
 
   allMoviesByType(type: string): Movie[] {
     return this.movies().filter(movie => movie.type === type);
+  }
+
+  searchMovies(movies: Movie[], query: string): Movie[] {
+    const term = normalize(query);
+    if (!term) return movies;
+    return movies.filter(movie =>
+      [movie.title, movie.director, movie.genre].some(field => normalize(field).includes(term))
+    );
   }
 
   getCinemaById(cinemaId: number): Movie | undefined {

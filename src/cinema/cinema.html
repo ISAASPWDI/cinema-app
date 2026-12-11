@@ -6,7 +6,8 @@
       <div
         class="search-mov-ser-div flex items-center gap-4 rounded-xl bg-neutral-900/80 px-4 py-3 ring-1 ring-neutral-800 focus-within:ring-neutral-600">
         <svg lucideSearch class="size-5 shrink-0 text-neutral-400"></svg>
-        <input type="text" placeholder="Search for movies or TV Series"
+        <input type="search" placeholder="Search for movies or TV Series" aria-label="Search for movies or TV Series"
+          [value]="search()" (input)="onSearch($event)"
           class="w-full min-w-0 bg-transparent text-sm text-white placeholder:text-neutral-400 border-0 outline-none" />
       </div>
     </div>
@@ -109,7 +110,13 @@
 
         </article>
         } @empty {
-        <p class="col-span-full text-sm text-neutral-400">No hay películas disponibles.</p>
+        <p class="col-span-full text-sm text-neutral-400">
+          @if (search()) {
+          No results for "{{ search() }}".
+          } @else {
+          No hay películas disponibles.
+          }
+        </p>
         }
       </div>
     </div>
