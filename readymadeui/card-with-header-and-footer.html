@@ -1,0 +1,84 @@
+<section aria-labelledby="cards-panel-title" class="bg-neutral-100 px-4 py-12 md:px-8 dark:bg-neutral-950">
+   <div class="mx-auto max-w-5xl">
+      <h2 id="cards-panel-title" class="sr-only">Workspace settings</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+         <div class="@container">
+            <article aria-labelledby="cards-panel-plan" class="flex h-full flex-col rounded-xl bg-white shadow-xs ring-1 ring-neutral-950/10 dark:bg-neutral-900 dark:ring-neutral-800">
+               <header class="flex items-start gap-3 p-4 @sm:p-5">
+                  <span class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-neutral-100 text-neutral-950 dark:bg-neutral-800 dark:text-neutral-50"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /><path d="M6 14h2" /></svg></span>
+                  <div class="min-w-0 flex-1">
+                     <h3 id="cards-panel-plan" class="text-base font-semibold text-neutral-950 dark:text-neutral-50">Team plan</h3>
+                     <p class="mt-0.5 text-sm text-neutral-600 dark:text-neutral-400">Renews Nov 14, 2026</p>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-green-50 px-2 py-0.5 text-xs font-medium whitespace-nowrap text-green-700 ring-1 ring-green-600/20 ring-inset dark:bg-green-500/10 dark:text-green-400 dark:ring-green-500/20"><span class="size-1.5 rounded-full bg-green-500"></span>Active</span>
+               </header>
+               <div class="border-t border-neutral-200 p-4 @sm:p-5 dark:border-neutral-800">
+                  <dl class="grid gap-2.5 @md:grid-cols-3 @md:gap-4">
+                     <div class="flex items-baseline justify-between gap-4 @md:block">
+                        <dt class="text-sm text-neutral-600 dark:text-neutral-400">Price</dt>
+                        <dd class="text-sm font-medium text-neutral-950 tabular-nums @md:mt-1 @md:text-base @md:font-semibold dark:text-neutral-50">$576<span class="text-sm font-normal text-neutral-600 dark:text-neutral-400"> /year</span></dd>
+                     </div>
+                     <div class="flex items-baseline justify-between gap-4 @md:block">
+                        <dt class="text-sm text-neutral-600 dark:text-neutral-400">Seats</dt>
+                        <dd class="text-sm font-medium text-neutral-950 tabular-nums @md:mt-1 @md:text-base @md:font-semibold dark:text-neutral-50">9 of 12</dd>
+                     </div>
+                     <div class="flex items-baseline justify-between gap-4 @md:block">
+                        <dt class="text-sm text-neutral-600 dark:text-neutral-400">Next invoice</dt>
+                        <dd class="text-sm font-medium text-neutral-950 tabular-nums @md:mt-1 @md:text-base @md:font-semibold dark:text-neutral-50">Nov 14, 2026</dd>
+                     </div>
+                  </dl>
+                  <div class="mt-5">
+                     <div class="flex items-baseline justify-between gap-4 text-[13px]">
+                        <span class="text-neutral-600 dark:text-neutral-400">Seats used</span>
+                        <span class="font-medium text-neutral-950 tabular-nums dark:text-neutral-50">75%</span>
+                     </div>
+                     <div role="progressbar" aria-label="Seats used" aria-valuenow="9" aria-valuemin="0" aria-valuemax="12" aria-valuetext="9 of 12 seats" class="mt-2 h-1.5 overflow-hidden rounded-full bg-neutral-100 dark:bg-neutral-800">
+                        <div class="h-full w-3/4 rounded-full bg-zinc-950 dark:bg-zinc-50"></div>
+                     </div>
+                     <p class="mt-2 text-[13px] text-neutral-600 dark:text-neutral-400">3 seats left. Extra seats are $48 a year each.</p>
+                  </div>
+               </div>
+               <footer class="mt-auto flex flex-col gap-2 border-t border-neutral-200 px-4 py-3 @xs:flex-row @xs:justify-end @sm:px-5 dark:border-neutral-800">
+                  <button type="button" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md bg-neutral-100 px-3 text-[13px] font-medium whitespace-nowrap text-neutral-950 transition-colors duration-150 hover:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px dark:bg-neutral-800 dark:text-neutral-50 dark:hover:bg-neutral-700 dark:focus-visible:outline-zinc-50">Manage plan</button>
+                  <button type="button" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md bg-zinc-950 px-3 text-[13px] font-medium whitespace-nowrap text-white shadow-xs transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200 dark:focus-visible:outline-zinc-50"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><line x1="19" x2="19" y1="8" y2="14" /><line x1="22" x2="16" y1="11" y2="11" /></svg>Add seats</button>
+               </footer>
+            </article>
+         </div>
+         <div class="@container">
+            <article aria-labelledby="cards-panel-2fa" class="flex h-full flex-col rounded-xl bg-white shadow-xs ring-1 ring-neutral-950/10 dark:bg-neutral-900 dark:ring-neutral-800">
+               <header class="flex items-start gap-3 p-4 @sm:p-5">
+                  <span class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-neutral-100 text-neutral-950 dark:bg-neutral-800 dark:text-neutral-50"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg></span>
+                  <div class="min-w-0 flex-1">
+                     <h3 id="cards-panel-2fa" class="text-base font-semibold text-neutral-950 dark:text-neutral-50">Two-step verification</h3>
+                     <p class="mt-0.5 text-sm text-neutral-600 dark:text-neutral-400">Recommended for admins</p>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium whitespace-nowrap text-amber-800 ring-1 ring-amber-600/20 ring-inset dark:bg-amber-500/10 dark:text-amber-400 dark:ring-amber-500/20"><span class="size-1.5 rounded-full bg-amber-500"></span>Off</span>
+               </header>
+               <div class="border-t border-neutral-200 p-4 @sm:p-5 dark:border-neutral-800">
+                  <p class="text-sm/6 text-neutral-600 dark:text-neutral-400">Add a second step at sign-in, so a stolen password alone can't open your workspace.</p>
+                  <ul class="mt-4 grid gap-3">
+                     <li class="flex items-start gap-3">
+                        <span class="mt-0.5 text-neutral-600 dark:text-neutral-400"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg></span>
+                        <div class="min-w-0 text-sm">
+                           <p class="flex flex-wrap items-center gap-x-2 gap-y-1 font-medium text-neutral-950 dark:text-neutral-50">Authenticator app<span class="inline-flex items-center rounded-md border border-neutral-200 bg-white px-1.5 py-0.5 text-xs font-medium whitespace-nowrap text-neutral-950 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">Recommended</span></p>
+                           <p class="mt-0.5 text-neutral-600 dark:text-neutral-400">Codes from 1Password, Authy or Google Authenticator</p>
+                        </div>
+                     </li>
+                     <li class="flex items-start gap-3">
+                        <span class="mt-0.5 text-neutral-600 dark:text-neutral-400"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></svg></span>
+                        <div class="min-w-0 text-sm">
+                           <p class="font-medium text-neutral-950 dark:text-neutral-50">Text message</p>
+                           <p class="mt-0.5 text-neutral-600 dark:text-neutral-400">Codes sent to +44 7700 900123</p>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+               <footer class="mt-auto flex flex-col gap-3 border-t border-neutral-200 px-4 py-3 @xs:flex-row @xs:items-center @xs:justify-between @sm:px-5 dark:border-neutral-800">
+                  <a href="#" class="self-start rounded-sm text-sm whitespace-nowrap text-neutral-600 transition-colors duration-150 hover:text-neutral-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 @xs:self-auto dark:text-neutral-400 dark:hover:text-neutral-50 dark:focus-visible:outline-zinc-50">How it works</a>
+                  <button type="button" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md bg-neutral-100 px-3 text-[13px] font-medium whitespace-nowrap text-neutral-950 transition-colors duration-150 hover:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px dark:bg-neutral-800 dark:text-neutral-50 dark:hover:bg-neutral-700 dark:focus-visible:outline-zinc-50"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Set up</button>
+               </footer>
+            </article>
+         </div>
+      </div>
+   </div>
+</section>
