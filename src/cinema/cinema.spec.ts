@@ -25,7 +25,7 @@ describe('CinemaComponent search', () => {
   it('filters the catalog of the current type as the user types', async () => {
     const fixture = TestBed.createComponent(CinemaComponent);
     await fixture.whenStable();
-    expect(cardTitles(fixture.nativeElement)).toHaveLength(5);
+    expect(cardTitles(fixture.nativeElement)).toHaveLength(9);
 
     await type(fixture, 'nolan');
     expect(cardTitles(fixture.nativeElement)).toEqual(['Interstellar', 'Inception', 'The Dark Knight']);

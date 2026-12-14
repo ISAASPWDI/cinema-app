@@ -24,7 +24,8 @@ describe('CinemaService', () => {
   });
 
   it('filters by media type', () => {
-    expect(service.allMoviesByType('Series').map(m => m.title)).toEqual(['Breaking Bad']);
+    expect(service.allMoviesByType('Series').map(m => m.title)).toEqual(['Breaking Bad', 'Stranger Things', 'The Office', 'Arcane', 'Dark']);
+    expect(service.allMoviesByType('Tv')).toHaveLength(4);
   });
 
   it('returns undefined for an unknown id', () => {
