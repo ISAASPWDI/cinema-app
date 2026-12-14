@@ -15,7 +15,7 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const links = [...fixture.nativeElement.querySelectorAll('nav a')].map((a: Element) => a.getAttribute('aria-label'));
-    expect(links).toEqual(['Home', 'Movies', 'Series', 'TV', 'Favourites']);
+    expect(links).toEqual(['Home', 'Movies', 'Series', 'TV', 'Favourites', 'Account']);
   });
 
   it('shows the toast while there is a message', async () => {

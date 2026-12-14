@@ -112,6 +112,28 @@
             </a>
           </li>
 
+          <li>
+            <a
+              routerLink="/account"
+              routerLinkActive
+              #account="routerLinkActive"
+              aria-label="Account"
+              class="flex items-center gap-2 rounded-lg p-1.5 transition-colors hover:bg-neutral-800/70"
+            >
+              <svg
+                lucideCircleUser
+                class="size-6 transition-colors"
+                [class]="account.isActive ? 'text-white' : 'text-gray-500'"
+              ></svg>
+              <span
+                class="hidden text-sm font-medium transition-colors md:inline"
+                [class]="account.isActive ? 'text-white' : 'text-gray-400'"
+              >
+                Account
+              </span>
+            </a>
+          </li>
+
         </ul>
       </div>
     </nav>
