@@ -12,8 +12,8 @@
       @if (cinema(); as movie) {
       <button type="button" (click)="toggleBookmark(movie.id)" [attr.aria-pressed]="movie.bookmarked"
         [attr.aria-label]="movie.bookmarked ? 'Remove from favourites' : 'Add to favourites'"
-        [class.bg-red-600]="movie.bookmarked"
-        class="flex size-9 items-center justify-center rounded-full bg-neutral-900 text-white ring-1 ring-neutral-800 transition-colors hover:bg-neutral-800 cursor-pointer">
+        [class]="movie.bookmarked ? 'bg-neutral-700 ring-neutral-500' : 'bg-neutral-900 ring-neutral-800'"
+        class="flex size-9 items-center justify-center rounded-full text-white ring-1 transition-colors hover:bg-neutral-700 cursor-pointer">
         @if (movie.bookmarked) {
         <svg lucideBookmarkCheck class="size-5 text-white"></svg>
         } @else {
